@@ -1,0 +1,123 @@
+---
+import Layout from "../layouts/Layout.astro";
+import stanceImage from "../assets/images/zenkutsu_dachi.png";
+---
+
+<Layout title="The Power Stance">
+  <div
+    class="p-header"
+    style="background: linear-gradient(to bottom, var(--surface-alt), var(--bg-color));"
+  >
+    <div class="container">
+      <h1 class="text-gradient" style="font-size: 4rem;">THE POWER STANCE</h1>
+      <p style="font-size: 1.2rem; color: var(--text-muted);">
+        Mobility is life. Your stance is your launchpad.
+      </p>
+    </div>
+  </div>
+
+  <section class="container">
+    <div
+      style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;"
+    >
+      <div class="glass-card" style="position: sticky; top: 120px;">
+        <div style="position: relative;">
+          <img
+            src={stanceImage.src}
+            alt="Power Stance"
+            style="width: 100%; filter: drop-shadow(0 0 15px var(--primary-glow)) hue-rotate(180deg);"
+          />
+          <div
+            style="position: absolute; top: 0; left:0; width:100%; height:100%; background: radial-gradient(circle, transparent 50%, var(--bg-color) 100%);"
+          >
+          </div>
+        </div>
+      </div>
+
+      <div class="steps-container">
+        <div class="step-v">
+          <div class="step-num-v">01</div>
+          <div class="step-txt">
+            <h3>READY UP</h3>
+            <p>
+              Start with feet shoulder-width apart. Tension in the legs, ready
+              to explode. In American Karate, we don't stand still—we stay
+              dynamic.
+            </p>
+          </div>
+        </div>
+
+        <div class="step-v">
+          <div class="step-num-v">02</div>
+          <div class="step-txt">
+            <h3>THE SPLIT</h3>
+            <p>
+              Step one foot back about two shoulder-widths. Front knee is bent,
+              but not over-extended. You want 50/50 weight distribution for max
+              agility.
+            </p>
+          </div>
+        </div>
+
+        <div class="step-v">
+          <div class="step-num-v">03</div>
+          <div class="step-txt">
+            <h3>GUARD UP</h3>
+            <p>
+              Hands at cheekbone level. Elbows tucked in. This isn't just about
+              looks—it's about protection. Keep your chin down and eyes on the
+              prize.
+            </p>
+          </div>
+        </div>
+
+        <div class="p-tip">
+          <strong>PRO PLAYER TIP:</strong>
+          <p>
+            Always stay on the balls of your feet. Flat-footed is dead-footed.
+            Keep the movement "springy" like a gaming character idle animation!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .p-header {
+    padding: 10rem 0 4rem;
+    text-align: center;
+  }
+  .steps-container {
+    display: grid;
+    gap: 4rem;
+  }
+  .step-v {
+    display: flex;
+    gap: 2rem;
+  }
+  .step-num-v {
+    font-family: var(--font-display);
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--primary-color);
+    line-height: 1;
+    opacity: 0.3;
+  }
+  .step-txt h3 {
+    margin-bottom: 0.5rem;
+    letter-spacing: 2px;
+  }
+  .p-tip {
+    background: rgba(0, 212, 255, 0.1);
+    border: 1px dashed var(--primary-color);
+    padding: 2rem;
+    border-radius: 12px;
+    margin-top: 2rem;
+  }
+  .p-tip strong {
+    display: block;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+  }
+</style>

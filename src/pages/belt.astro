@@ -1,0 +1,123 @@
+---
+import Layout from "../layouts/Layout.astro";
+import beltImage from "../assets/images/belt_tied.png";
+---
+
+<Layout title="Belt Mastery">
+  <div class="p-header">
+    <div class="container">
+      <h1 class="text-gradient" style="font-size: 4rem;">BELT MASTERY</h1>
+      <p style="font-size: 1.2rem; color: var(--text-muted);">
+        The gear. The rank. The ultimate flex.
+      </p>
+    </div>
+  </div>
+
+  <section class="container">
+    <div
+      style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 4rem; align-items: start;"
+    >
+      <div
+        class="glass-card"
+        style="border-color: #00ff88; box-shadow: 0 0 20px rgba(0, 255, 136, 0.2);"
+      >
+        <img
+          src={beltImage.src}
+          alt="The Belt"
+          style="width: 100%; border-radius: 8px; filter: saturate(1.5) contrast(1.1);"
+        />
+        <div style="margin-top: 2rem; text-align: center;">
+          <h3 style="color: #00ff88;">THE FINISH LINE</h3>
+          <p>
+            Both ends perfectly even. A clean square knot. Absolute balance.
+          </p>
+        </div>
+      </div>
+
+      <div class="steps-container">
+        <div class="step-v">
+          <div class="step-num-v" style="color: #00ff88;">01</div>
+          <div class="step-txt">
+            <h3>CENTER UP</h3>
+            <p>
+              Fold your belt. Find the mid-point. Place it at your core. This is
+              your center of gravity.
+            </p>
+          </div>
+        </div>
+
+        <div class="step-v">
+          <div class="step-num-v" style="color: #00ff88;">02</div>
+          <div class="step-txt">
+            <h3>DOUBLE WRAP</h3>
+            <p>
+              Whip those ends around your back and bring them back to the front.
+              Fast. Precise. Tighten the base.
+            </p>
+          </div>
+        </div>
+
+        <div class="step-v">
+          <div class="step-num-v" style="color: #00ff88;">03</div>
+          <div class="step-txt">
+            <h3>THE ANCHOR</h3>
+            <p>
+              Left over right. Tuck it under BOTH layers. Pull it through. This
+              is what keeps your gear locked in during battle.
+            </p>
+          </div>
+        </div>
+
+        <div class="step-v">
+          <div class="step-num-v" style="color: #00ff88;">04</div>
+          <div class="step-txt">
+            <h3>KNOT IT</h3>
+            <p>
+              Take the top end over the bottom. Loop through. Pull sideways with
+              intent. You're ready to train.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .p-header {
+    padding: 10rem 0 4rem;
+    text-align: center;
+    background: radial-gradient(
+      circle at top,
+      rgba(0, 255, 136, 0.1),
+      transparent
+    );
+  }
+  .steps-container {
+    display: grid;
+    gap: 3rem;
+  }
+  .step-v {
+    display: flex;
+    gap: 2rem;
+    background: rgba(255, 255, 255, 0.02);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+  }
+  .step-v:hover {
+    background: rgba(0, 255, 136, 0.05);
+    border-color: rgba(0, 255, 136, 0.3);
+  }
+  .step-num-v {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1;
+  }
+  .step-txt h3 {
+    margin-bottom: 0.2rem;
+    font-size: 1.1rem;
+  }
+</style>

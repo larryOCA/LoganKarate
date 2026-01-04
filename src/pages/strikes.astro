@@ -1,0 +1,136 @@
+---
+import Layout from "../layouts/Layout.astro";
+import strikeImage from "../assets/images/seiken_choku_zuki.png";
+---
+
+<Layout title="Striking Skills">
+  <div
+    class="p-header"
+    style="background: linear-gradient(to bottom, var(--surface-alt), var(--bg-color));"
+  >
+    <div class="container">
+      <h1
+        class="text-gradient"
+        style="font-size: 4rem; color: var(--secondary-color);"
+      >
+        STRIKING SKILLS
+      </h1>
+      <p style="font-size: 1.2rem; color: var(--text-muted);">
+        Precision. Speed. Impact. High-frequency combat.
+      </p>
+    </div>
+  </div>
+
+  <section class="container">
+    <div
+      style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: start;"
+    >
+      <div class="steps-container">
+        <div class="step-v">
+          <div class="step-num-v" style="color: var(--secondary-color);">
+            01
+          </div>
+          <div class="step-txt">
+            <h3>LOAD THE COIL</h3>
+            <p>
+              Power starts in the floor. Rotate your back foot and hips to wind
+              up. Imagine a spring being compressed. Your lead hand is the
+              trigger.
+            </p>
+          </div>
+        </div>
+
+        <div class="step-v">
+          <div class="step-num-v" style="color: var(--secondary-color);">
+            02
+          </div>
+          <div class="step-txt">
+            <h3>LAUNCH & ROTATE</h3>
+            <p>
+              Explode forward! Rotate your fist at the very end of the punch to
+              create a "drilling" effect. Keep your jaw protected by your
+              shoulder.
+            </p>
+          </div>
+        </div>
+
+        <div class="step-v">
+          <div class="step-num-v" style="color: var(--secondary-color);">
+            03
+          </div>
+          <div class="step-txt">
+            <h3>SNAP BACK</h3>
+            <p>
+              Don't leave your hand out there! Snap it back to your face faster
+              than it went out. A "sticky" punch gets you counter-attacked.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="p-tip"
+          style="border-color: var(--secondary-color); background: rgba(255, 0, 255, 0.05);"
+        >
+          <strong style="color: var(--secondary-color);">COMBO TIP:</strong>
+          <p>
+            The Jab is your set-up. Use it to blind the opponent, then follow up
+            with a Cross or a Head Kick. Speed over everything!
+          </p>
+        </div>
+      </div>
+
+      <div
+        class="glass-card"
+        style="border-color: var(--secondary-color); position: sticky; top: 120px;"
+      >
+        <div style="position: relative;">
+          <img
+            src={strikeImage.src}
+            alt="Striking Tech"
+            style="width: 100%; filter: drop-shadow(0 0 15px var(--secondary-glow)) contrast(1.1);"
+          />
+          <div
+            style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(45deg, var(--bg-color) 0%, transparent 100%);"
+          >
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .p-header {
+    padding: 10rem 0 4rem;
+    text-align: center;
+  }
+  .steps-container {
+    display: grid;
+    gap: 4rem;
+  }
+  .step-v {
+    display: flex;
+    gap: 2rem;
+  }
+  .step-num-v {
+    font-family: var(--font-display);
+    font-size: 3rem;
+    font-weight: 900;
+    line-height: 1;
+    opacity: 0.3;
+  }
+  .step-txt h3 {
+    margin-bottom: 0.5rem;
+    letter-spacing: 2px;
+  }
+  .p-tip {
+    border: 1px dashed white;
+    padding: 2rem;
+    border-radius: 12px;
+    margin-top: 2rem;
+  }
+  .p-tip strong {
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+</style>
